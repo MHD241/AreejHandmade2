@@ -217,3 +217,7 @@ Preview: https://claude.ai/artifact/5xeHSadRdFuzHrmQhjvQte (version 3 = full red
 
 ### Merged to main
 - PR #11 merged: g1, g2 (map keyrings), g3 (tally counter), g4 (peace hand keyring) are live in Gifts.
+
+### Member codes are one-time use, on branch member-codes-one-time (not pushed)
+- assets/account.js: usedCodes (from the account's orders table, plus any order logged this session); isCodeUsed(). index.html couponState blocks a used member code with a message. account.html Member codes tab shows "Used" and the tile counts codes still available. Guest codes (WELCOME10 etc.) are unchanged.
+- A code counts as used when the order is logged (customer taps send on WhatsApp while logged in). Optional SQL backup (unique index) is in docs/supabase-accounts.sql comments.
