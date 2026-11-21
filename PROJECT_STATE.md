@@ -217,3 +217,7 @@ Preview: https://claude.ai/artifact/5xeHSadRdFuzHrmQhjvQte (version 3 = full red
 
 ### Merged to main
 - PR #11 merged: g1, g2 (map keyrings), g3 (tally counter), g4 (peace hand keyring) are live in Gifts.
+
+### Floral Cable Organiser (g5), on branch add-cable-organiser (not pushed)
+- products/g5.html: £5, Gifts, colours Blue / Pink; picking a colour swaps the main photo (and basket image). Photos: assets/photos/cable-organiser-{blue,pink,group,flat}.jpg.
+- Open: confirm material/size wording and whether more colours exist; Gifts card shows the blue photo only.
