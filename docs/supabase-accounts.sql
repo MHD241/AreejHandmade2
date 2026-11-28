@@ -44,3 +44,6 @@ revoke update, delete, truncate on public.orders from authenticated;
 --  1. Authentication > URL Configuration: set Site URL to https://areejhandmade.com
 --     (confirmation and password-reset emails link back there).
 --  2. Authentication > Providers > Email: leave "Confirm email" ON (safer) or turn it OFF for instant sign-up.
+
+-- OPTIONAL backup so each member code can only ever be logged once per account (run once, in a new query):
+-- create unique index if not exists orders_member_code_once on public.orders (user_id, code) where code in ('MEMBER10','MEMBERPLUS');

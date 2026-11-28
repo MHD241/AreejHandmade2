@@ -77,3 +77,5 @@ body.account-page{background:var(--ac-bg);color:var(--ac-text)}
   .ac-stats{gap:8px}.ac-stat{padding:14px}.ac-stat b{font-size:1.8rem}.ac-stat span{font-size:12px}
   .ac-card{padding:18px}.ac-panel h2{font-size:1.9rem}
 }
+
+.ac-code.used{opacity:.62}.ac-code.used b{text-decoration:line-through}.ac-used{padding:6px 14px;border:1px solid var(--ac-line);border-radius:999px;font-size:13px;font-weight:600;color:var(--ac-mute)}
