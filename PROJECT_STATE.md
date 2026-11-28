@@ -226,3 +226,6 @@ Preview: https://claude.ai/artifact/5xeHSadRdFuzHrmQhjvQte (version 3 = full red
 ### Floral Cable Organiser (g5), on branch add-cable-organiser (not pushed)
 - products/g5.html: £5, Gifts, colours Blue / Pink; picking a colour swaps the main photo (and basket image). Photos: assets/photos/cable-organiser-{blue,pink,group,flat}.jpg.
 - Open: confirm material/size wording and whether more colours exist; Gifts card shows the blue photo only.
+### Member codes are one-time use, on branch member-codes-one-time (not pushed)
+- assets/account.js: usedCodes (from the account's orders table, plus any order logged this session); isCodeUsed(). index.html couponState blocks a used member code with a message. account.html Member codes tab shows "Used" and the tile counts codes still available. Guest codes (WELCOME10 etc.) are unchanged.
+- A code counts as used when the order is logged (customer taps send on WhatsApp while logged in). Optional SQL backup (unique index) is in docs/supabase-accounts.sql comments.
