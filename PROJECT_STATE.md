@@ -223,3 +223,6 @@ Preview: https://claude.ai/artifact/5xeHSadRdFuzHrmQhjvQte (version 3 = full red
 - Home Gifts tile is no longer "Coming soon": real copy, "Shop gifts" button, keyring photo. Gifts nav item now reads "View all gifts". Palestinian dropdown now lists the Tatreez Palestine Map.
 - Bug scan (25 pages, 20 products, mobile and tablet widths): no JS errors, broken images or dead links; every product adds to the basket; no horizontal overflow.
 - Still needed before public: privacy/delivery/returns info (owner facts), live test of accounts/reviews, Supabase redirect URL, product detail confirmations, robots.txt/sitemap.xml/social share image.
+### Floral Cable Organiser (g5), on branch add-cable-organiser (not pushed)
+- products/g5.html: £5, Gifts, colours Blue / Pink; picking a colour swaps the main photo (and basket image). Photos: assets/photos/cable-organiser-{blue,pink,group,flat}.jpg.
+- Open: confirm material/size wording and whether more colours exist; Gifts card shows the blue photo only.
