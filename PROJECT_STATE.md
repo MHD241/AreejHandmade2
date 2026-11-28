@@ -229,3 +229,6 @@ Preview: https://claude.ai/artifact/5xeHSadRdFuzHrmQhjvQte (version 3 = full red
 ### Member codes are one-time use, on branch member-codes-one-time (not pushed)
 - assets/account.js: usedCodes (from the account's orders table, plus any order logged this session); isCodeUsed(). index.html couponState blocks a used member code with a message. account.html Member codes tab shows "Used" and the tile counts codes still available. Guest codes (WELCOME10 etc.) are unchanged.
 - A code counts as used when the order is logged (customer taps send on WhatsApp while logged in). Optional SQL backup (unique index) is in docs/supabase-accounts.sql comments.
+
+### Merged to main
+- PR #12 merged: Alpha badge removed, Gifts tile and nav updated, Palestinian menu lists the map, Floral Cable Organiser (g5), one-time member codes. Hero redesign (branch hero-sweet-oven-style) is still held back until the owner names it.
